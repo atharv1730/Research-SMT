@@ -1,6 +1,8 @@
 (declare-const a Int)
-(declare-fun f (Int Bool) Int)
+(assert (> a 50))
 (assert (< a 10))
-(assert (< (f a true) 100))
 (check-sat)
 (get-model)
+; This is a test comment
+
+
