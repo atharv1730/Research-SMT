@@ -1,8 +1,11 @@
-(declare-const a Int)
-(assert (> a 50))
-(assert (< a 10))
+; Congruence
+(declare-sort A)
+(declare-const x A)
+(declare-const y A)
+(declare-fun f (A) A)
+(assert (= (f (f x)) x))
+(assert (= (f (f y)) y))
+(assert (= (f x) y))
+(assert (not (= x y)))
 (check-sat)
 (get-model)
-; This is a test comment
-
-
