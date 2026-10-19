@@ -1,5 +1,6 @@
-method Double (x: int) returns (r: int)
-    ensures r == x * 2
+method safeDivide(a: int, b:int) returns (result: int)
+    requires b != 0
+    ensures result == a / b
 {
-    r := x + x;
+    result := a / b;
 }
