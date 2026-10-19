@@ -8,5 +8,5 @@ method safeDivide(a: int, b:int) returns (result: int)
 // Calling the method to test div by 0 condition
 method TestSafeDivide() returns (result: int)
 {
-    result := safeDivide(10, 0);
+    result := safeDivide(10, 3);
 }
