@@ -1,6 +1,6 @@
 // Loop invariants
 
-// Sum of first n natural numebers
+// Sum of first n natural numbers
 
 method Sum(n: int) returns (result: int)
     requires n >= 0
